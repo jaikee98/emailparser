@@ -1,0 +1,9 @@
+rootProject.name = 'vcn-email-parser'
+
+include 'common'
+include 'email-ingestion'
+include 'parsing-engine'
+include 'decryption-service'
+include 'auth-service'
+include 'system-of-record'
+include 'gateway'
